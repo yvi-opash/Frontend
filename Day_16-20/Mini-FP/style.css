@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* BODY */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff1e6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #ff7a00;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* MAIN CONTAINER */
+body > div {
+  background: #ffffff;
+  width: 100%;
+  max-width: 900px;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(255, 122, 0, 0.2);
+}
+
+/* INPUT SECTION */
+body > div > div {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+/* INPUTS */
+input {
+  flex: 1;
+  min-width: 180px;
+  padding: 14px 20px;
+  border: 2px solid #ffd1a3;
+  border-radius: 50px;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #ff7a00;
+}
+
+/* ADD BUTTON */
+button#add {
+  padding: 14px 30px;
+  background: #ff7a00;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* TABLE */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 12px;
+}
+
+/* TABLE HEAD */
+th {
+  padding: 10px 20px;
+  color: #ff9f43;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  text-align: left;
+}
+
+/* TABLE ROW */
+tbody tr {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* TABLE CELL */
+td {
+  padding: 18px 20px;
+  font-weight: 500;
+}
+
+/* ACTION COLUMN */
+td:nth-child(4) {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+/* ACTION BUTTONS */
+tbody button {
+  padding: 8px 18px;
+  border: none;
+  border-radius: 50px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* DELETE */
+tbody button:first-of-type {
+  background: #e74c3c;
+  color: white;
+}
+
+/* EDIT */
+tbody button:last-of-type {
+  background: #1e90ff;
+  color: white;
+}
+
+/* ---------------- MOBILE RESPONSIVE ---------------- */
+
+@media (max-width: 600px) {
+
+  /* FORM STACK */
+  body > div > div {
+    flex-direction: column;
+  }
+
+  input,
+  button#add {
+    width: 100%;
+  }
+
+  /* TABLE SCROLL */
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  /* SMALLER BUTTONS */
+  td:nth-child(4) {
+    gap: 6px;
+  }
+
+  tbody button {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+}
